@@ -1,0 +1,5 @@
+Welcome to the Next-React wiki!
+Librerias
+* [react-hook-form](https://react-hook-form.com/get-started)
+* [SweetAlert](https://sweetalert2.github.io/recipe-gallery/sweetalert2-react.html)
+* [Axios](https://www.npmjs.com/package/axios)
