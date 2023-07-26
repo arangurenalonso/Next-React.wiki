@@ -6,3 +6,4 @@ Librerias
 * [react-data-grid](https://mui.com/x/react-data-grid/getting-started/)
   * yarn add @mui/x-data-grid
   * yarn add @mui/material @emotion/react @emotion/styled
+  * yarn add @mui/styled-engine-sc styled-components
